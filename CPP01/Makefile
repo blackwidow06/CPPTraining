@@ -4,9 +4,14 @@ CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
 SRC = main.cpp \
-	Monster.cpp 
+	Monster.cpp \
+	summonOnStack.cpp \
+	summonHorde.cpp \
+	Knight.cpp \
+	Rogue.cpp \
+	Weapon.cpp \
+	Oracle.cpp
 	
-
 OBJ = $(SRC:.cpp=.o)
 
 all: $(NAME)
